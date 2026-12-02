@@ -1,0 +1,12 @@
+{
+  "name": "computesdk",
+  "version": "0.1.0",
+  "description": "Run code in cloud sandboxes across 26+ providers, manage ComputeSDK Actions CI runs, check provider keys, and read benchmark results.",
+  "mcpServers": {
+    "computesdk": {
+      "type": "http",
+      "url": "https://platform.computesdk.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
