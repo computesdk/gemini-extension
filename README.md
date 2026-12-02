@@ -52,9 +52,9 @@ no API key is stored in the extension.
 - `providers`: provider key status and rates.
 - `benchmarks`: read benchmark results and reliability.
 
-The skills are copied from
+The skills are synced automatically from
 [`plugins/computesdk-router`](https://github.com/computesdk/computesdk/tree/main/plugins/computesdk-router)
-in the ComputeSDK repo.
+in the ComputeSDK repo. Change them there, not here.
 
 ## Links
 
